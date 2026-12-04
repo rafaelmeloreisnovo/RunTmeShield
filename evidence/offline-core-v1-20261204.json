@@ -1,0 +1,81 @@
+{
+  "schema": "runtmeshield.scoped-receipt.v1",
+  "id": "MU-RUNTMESHIELD-OFFLINE-CORE-20261204-S1",
+  "parent": "75e88de44d0be2a6e011ae7b7f7a207ee18d5e0e",
+  "tested_source": "74f22387315d4e9d54aa5ec8fa9708bd3482d9da",
+  "documentation_ref": "6b29ef14654eaf5c8e6c452c09e2ef86d23d5357",
+  "state": "TESTED_LOCAL_SCOPED",
+  "claim_allowed": false,
+  "environment": {
+    "architecture": "x86_64",
+    "cc": "Debian GCC 14.2.0",
+    "javac": "21.0.12.1",
+    "clang": "17.0.0"
+  },
+  "source_blobs": {
+    "core/shield.c": "3e05a3741bf51077d7b2f1aa998814cf8194dda4",
+    "core/Shield.java": "c510e7e259b6236394e01cd60ed2e1a8ff1059d2",
+    "core/test.py": "cefa28d54f063d733fc43d8cc10f34b6ba4940c8",
+    "core/Boundary.java": "36298da49ee18035b29b20fd223f4dab92a3bf6c",
+    "core/boundary.c": "6fa641ffb0c7fa240516db7a8eeeb3d17380b571"
+  },
+  "tests": {
+    "differential": {
+      "operations": 12000,
+      "valid_inputs": 6400,
+      "invalid_inputs": 3200,
+      "pops": 2400,
+      "drops": 3938,
+      "calendar_samples": 4006,
+      "mismatches": 0
+    },
+    "exhaustive_calendar": {
+      "valid_days": 3652059,
+      "mismatches": 0
+    },
+    "boundary_java": "PASS_SCOPED",
+    "boundary_c_asan_ubsan": "PASS_SCOPED",
+    "undefined_symbols_host": 0,
+    "arena_host_bytes": 4112
+  },
+  "cross_compiled_objects": [
+    {
+      "target": "aarch64-linux-android",
+      "elf_class": 64,
+      "text_bytes": 916,
+      "undefined_symbols": 0,
+      "sha256": "68a102fe8ccf34b583f153488d2b6789460bb758089c2705f4435e77fa28c260"
+    },
+    {
+      "target": "armv7a-linux-androideabi",
+      "elf_class": 32,
+      "text_bytes": 1176,
+      "undefined_symbols": 0,
+      "sha256": "6b140c5a2959118581df22bbee15f56a5777a4430bb82e79ce8872ff6abfa0c3"
+    }
+  ],
+  "artifact_custody": "LOCAL_ONLY_NOT_RELEASED",
+  "gate_state": {
+    "G00": "PARTIAL_LICENSE_PENDING",
+    "G01": "PARTIAL_EVENT_CODEC_ONLY",
+    "G02": "PARTIAL_TESTED_LOCAL_CALENDAR_CODEC",
+    "G03": "PARTIAL_TESTED_LOCAL_SINGLE_OWNER_FIFO",
+    "G04": "PARTIAL_CROSS_COMPILED_NO_ARM_EXECUTION_OR_BENCHMARK",
+    "G05": "BLOCKED_SDK_NDK_DEVICE_UNAVAILABLE",
+    "G06": "NOT_RUN",
+    "G07": "NOT_RUN",
+    "G08": "NOT_RUN",
+    "G09": "NOT_RUN",
+    "G10": "NOT_RUN"
+  },
+  "limits": [
+    "no hosted CI observed",
+    "no physical device",
+    "no complete FFI ABI test",
+    "no Frida hooks",
+    "no external private dependency or license grant",
+    "no statistical Six Sigma process capability claim"
+  ],
+  "rollback": "leave branch unmerged or successor revert",
+  "next": "typed signature/occurrence/transmission contract; typed C API/FFI; ARM physical baseline before ASM"
+}
