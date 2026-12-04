@@ -1,0 +1,201 @@
+{
+  "schema": "runtmeshield.roadmap.v1",
+  "version": "1.0.0",
+  "repository": "rafaelmeloreisnovo/RunTmeShield",
+  "repository_id": "1483097680",
+  "claim_allowed": false,
+  "state": "DOCUMENTATION_ONLY",
+  "entry": [
+    "AGENTS.md",
+    "ROADMAP.md",
+    "contracts/roadmap.v1.json"
+  ],
+  "roadmap_ref": "30070e84b78800a630ca542f0a991a155a797528",
+  "selection": "earliest dependency-satisfied gate with authority and evidence; otherwise BLOCKED",
+  "authority": {
+    "producer": "rafaelmeloreisnovo/RunTmeShield",
+    "frida": "rafaelmeloreisnovo/frida-desktop",
+    "executor": "rafaelmeloreisnovo/RafGitTools",
+    "router": "rafaelmeloreisnovo/Mapa",
+    "private_database": "TOKEN_VAZIO_SCHEMA_ACL"
+  },
+  "required_receipt_fields": [
+    "id",
+    "parent",
+    "source_commit",
+    "scope",
+    "owner_role",
+    "toolchain",
+    "environment",
+    "artifact_ref",
+    "test",
+    "observed_output",
+    "falsifier",
+    "rollback",
+    "evidence_ref",
+    "readback"
+  ],
+  "gates": [
+    {
+      "id": "G00",
+      "depends_on": [],
+      "deliverable": "authority_license",
+      "falsifier": "rights_unknown_or_private_export",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G01",
+      "depends_on": [
+        "G00"
+      ],
+      "deliverable": "event_privacy_abi_contract",
+      "falsifier": "invalid_or_ambiguous_event_accepted",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G02",
+      "depends_on": [
+        "G01"
+      ],
+      "deliverable": "java_reference",
+      "falsifier": "calendar_codec_boundary_mismatch",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G03",
+      "depends_on": [
+        "G01",
+        "G02"
+      ],
+      "deliverable": "freestanding_arena",
+      "falsifier": "overflow_race_or_parity_failure",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G04",
+      "depends_on": [
+        "G03"
+      ],
+      "deliverable": "measured_arm_kernels",
+      "falsifier": "no_gain_or_abi_mismatch",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G05",
+      "depends_on": [
+        "G02",
+        "G03"
+      ],
+      "deliverable": "android_shell",
+      "falsifier": "jni_api_alignment_failure",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G06",
+      "depends_on": [
+        "G01",
+        "G05"
+      ],
+      "deliverable": "frida_bridge",
+      "falsifier": "unauthorized_target_or_payload",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G07",
+      "depends_on": [
+        "G03",
+        "G06"
+      ],
+      "deliverable": "doctor_shield_zip",
+      "falsifier": "unbounded_growth_or_privacy_failure",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G08",
+      "depends_on": [
+        "G00",
+        "G05"
+      ],
+      "deliverable": "artifact_supply_chain",
+      "falsifier": "untrusted_or_incompatible_artifact",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G09",
+      "depends_on": [
+        "G07",
+        "G08"
+      ],
+      "deliverable": "private_receipts",
+      "falsifier": "acl_replay_or_readback_failure",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    },
+    {
+      "id": "G10",
+      "depends_on": [
+        "G05",
+        "G06",
+        "G07",
+        "G08"
+      ],
+      "deliverable": "device_trials",
+      "falsifier": "overhead_regression_or_missing_evidence",
+      "acceptance_ref": "ROADMAP.md#roadmap-gates",
+      "status": "NOT_RUN",
+      "evidence_ref": null,
+      "gap": "TOKEN_VAZIO_NOT_EXECUTED",
+      "rollback": "disable or successor revert; preserve receipts"
+    }
+  ],
+  "constraints": {
+    "public_synthetic_only": true,
+    "automatic_activation": false,
+    "automatic_telemetry": false,
+    "authorized_targets_only": true,
+    "private_artifacts_in_public_repo": false,
+    "license": "TOKEN_VAZIO_AUTHOR_DECISION",
+    "candidate_record_bytes": 64,
+    "candidate_slab_bytes": 4096,
+    "abi_verified": false
+  }
+}
